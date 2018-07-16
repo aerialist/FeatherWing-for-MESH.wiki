@@ -6,7 +6,7 @@ It also acts as a GPIO accessory for Sony MESH GPIO tag, featuring three buttons
 * https://www.adafruit.com/feather
 * http://meshprj.com/en/
 
-There are two use scenarios of the product.
+There are two use scenarios of the product. Refer each wiki pages for detail.
 
 1. [[Use as Feather Wing for MESH]]
 
@@ -18,4 +18,8 @@ There are two use scenarios of the product.
 
 ## schematics
 
+[Schematics pdf in main repo](https://github.com/aerialist/FeatherWing-for-MESH/blob/master/FeatherWing_for_MESH_Schematics.pdf)
+
 ## layout
+
+[Layout pdf in main repo](https://github.com/aerialist/FeatherWing-for-MESH/blob/master/FeatherWing_for_MESH_LayoutTop.pdf)
