@@ -22,6 +22,7 @@ http://meshprj.com/support/faq/gpio/
 ## Connection diagram
 
 | MESH | Feather | Note |
+| --- | --- | --- |
 | AIN | Not connected (default) or A0 | Feather's A0 is DAC capable. Need to modify JP2. |
 | PWMOUT | A5 |  |
 | DOUT1 | 13 | Connected to LED on Feather board |
@@ -30,7 +31,7 @@ http://meshprj.com/support/faq/gpio/
 | DIN1 | 10 |  |
 | DIN2 | 6 |  |
 | DIN3 | 5 |  |
-| Vo | Not Connected (default) or 3v | short JP1 to connect Vo to 3v |
+| Vo | Not Connected (default) or 3v | short JP1 to connect Vo to 3v (Warning!!)|
 | GND | GND |  |
 
 ## Adafruit Feather pinout
@@ -44,13 +45,16 @@ http://meshprj.com/support/faq/gpio/
 To connect MESH's AIN to Feahter's A0 pin, add a blob of solder onto a side of JP2.
 And cut out the existing short connection.
 
-## Supplying power from MESH to Feather
+## Supplying power from MESH to Feather (Experts only!)
 
 If you want to supply power from MESH to Feather, add a blog of solder onto JP1.
 
 ![JP1](img/JP1.png)
 
 Note that MESH's Vo pin can only supply upto 100mA!
+WARNING!!! Do NOT power Feather by its USB port nor by its JST battery connector!
+There is no reverse current protection thus current from Feather 3v pin may flow into MESH's Vo pin.
+
 
 ## Example Arduino sketch
 
