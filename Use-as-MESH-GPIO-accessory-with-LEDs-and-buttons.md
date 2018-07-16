@@ -38,14 +38,14 @@ There is a companion LED to give visual clue what value to expect.
 
 Note that this circuit requires a power source (i.e. Vout to be HIGH)
 
-![JP2](/img/JP2.png)
+![JP2](img/JP2.png)
 
 To use Analog In trigger, you need to turn on Vout first.
 
-![vo](/img/vo_on.PNG)
+![vo](img/vo_on.PNG)
 
 Then you can place another GPIO tag block, choose "Analog In" then select trigger and adjust Threshold(V).
 
-![](/img/ain.png)
+![ain](img/ain.PNG)
 
 Unfortunately live value preview doesn't seem to exist for GPIO tag block although it exist for other analog sensor blocks...

@@ -39,7 +39,7 @@ http://meshprj.com/support/faq/gpio/
 
 ## Modify JP2 to connect AIN and A0
 
-![JP2](/img/JP2.png)
+![JP2](img/JP2.png)
 
 To connect MESH's AIN to Feahter's A0 pin, add a blob of solder onto a side of JP2.
 And cut out the existing short connection.
@@ -48,7 +48,7 @@ And cut out the existing short connection.
 
 If you want to supply power from MESH to Feather, add a blog of solder onto JP1.
 
-![JP1](/img/JP1.png)
+![JP1](img/JP1.png)
 
 Note that MESH's Vo pin can only supply upto 100mA!
 
